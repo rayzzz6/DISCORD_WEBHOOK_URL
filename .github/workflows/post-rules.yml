@@ -9,6 +9,6 @@ jobs:
         env:
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
-          curl -fsS -X POST -F 'payload_json=<banner.json' -F 'file=@banner.mp4' "$WEBHOOK"
+          curl -fsS -X POST -F 'payload_json=<banner.json' -F 'file=@banner.gif' "$WEBHOOK"
           sleep 2
           curl -fsS -X POST -H "Content-Type: application/json" -d @rules.json "$WEBHOOK"
