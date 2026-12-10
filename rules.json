@@ -3,10 +3,6 @@
   "embeds": [
     {
       "color": 9133302,
-      "image": {"url": "attachment://banner.gif"}
-    },
-    {
-      "color": 9133302,
       "title": "AREA 51 — Community Rules",
       "description": "Welcome to **Area 51**! A place to chill, connect, make friends and enjoy gaming together.\n\n**Read the rules below and keep the vibe good.**",
       "fields": [
@@ -22,6 +18,7 @@
         {"name": "10 · Enjoy Your Stay", "value": "• Make friends, play games, share moments.\n• Be the reason someone enjoys Area 51."},
         {"name": "━━━━━━━━━━━━━━━━━━━━", "value": "**Respect is mutual.** Treat others the way you expect to be treated.\n\nWelcome to **AREA 51**."}
       ],
+      "image": {"url": "attachment://banner.gif"},
       "footer": {"text": "AREA 51 • Respect is mutual."}
     }
   ]
